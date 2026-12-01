@@ -275,6 +275,12 @@ tasks.whenTaskAdded { task ->
     }
 }
 
+configurations.all {
+    // Google Play SDK Index: com.segment.analytics.android:analytics < 4.10.1 is non-compliant.
+    // Expo historically pulled 4.3.0 transitively; exclude so it cannot enter the release AAB.
+    exclude group: 'com.segment.analytics.android', module: 'analytics'
+}
+
 dependencies {
     implementation fileTree(dir: "libs", include: ["*.jar"])
     //noinspection GradleDynamicVersion

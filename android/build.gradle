@@ -5,11 +5,11 @@ buildscript {
         buildToolsVersion = "29.0.2"
         minSdkVersion = 23
         compileSdkVersion = 33
-        targetSdkVersion = 35
+        targetSdkVersion = 36
         // Read these values from a pair of files that is also read by iOS.
         // Edit VersionString.txt/BuildNumber.txt to update versioning. Do not embed version numbers in this Gradle file.
-        versionCode = 99
-        versionName = '4.2.3'
+        versionCode = 100
+        versionName = '4.2.4'
         kotlinVersion = "1.6.21"
     }
     repositories {
@@ -84,6 +84,8 @@ subprojects { subproject ->
             maven { url 'https://www.jitpack.io' }
         }
         subproject.configurations.all {
+            // Play policy: Segment Analytics < 4.10.1 is banned. Exclude if any Expo/RN dep pulls it.
+            exclude group: 'com.segment.analytics.android', module: 'analytics'
             resolutionStrategy {
                 force 'androidx.activity:activity:1.6.1'
                 force 'androidx.annotation:annotation-experimental:1.3.0'
