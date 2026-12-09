@@ -1,96 +1,41 @@
-.expo/*
-npm-debug.*
+# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
+
+# dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Native
+.kotlin/
+*.orig.*
 *.jks
 *.p8
 *.p12
 *.key
 *.mobileprovision
-*.orig.*
-web-build/
-web-report/
+
+# Metro
+.metro-health-check*
+
+# debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
 
 # macOS
 .DS_Store
-envVariables.ts
-.vscode/.react/debuggerWorker.js
-.vscode/.react/App.tsx.map
-.vscode/launch.json
-.vscode/.react/src%5CApp.tsx.bundle
+*.pem
 
-# auth files
-google-services.json
-GoogleService-Info.plist
+# local env files
+.env*.local
 
-# webStorm ide
-.idea/*
-# Jest Test Coverage
-coverage/\*\*/*
+# typescript
+*.tsbuildinfo
 
-# Xcode
-#
-
-## Build generated
-build/
-DerivedData/
-
-## Various settings
-*.pbxuser
-!default.pbxuser
-*.mode1v3
-!default.mode1v3
-*.mode2v3
-!default.mode2v3
-*.perspectivev3
-!default.perspectivev3
-xcuserdata/
-
-## Other
-*.moved-aside
-*.xccheckout
-*.xcscmblueprint
-
-## Obj-C/Swift specific
-*.hmap
-*.ipa
-*.dSYM.zip
-*.dSYM
-
-## Playgrounds
-timeline.xctimeline
-playground.xcworkspace
-android/.gradle/6.9/executionHistory/executionHistory.bin
-android/.gradle/6.9/executionHistory/executionHistory.lock
-android/.gradle/6.9/fileHashes/fileHashes.bin
-android/.gradle/6.9/fileHashes/fileHashes.lock
-android/.gradle/6.9/fileHashes/resourceHashesCache.bin
-android/.gradle/6.9/javaCompile/classAnalysis.bin
-android/.gradle/6.9/javaCompile/jarAnalysis.bin
-android/.gradle/6.9/javaCompile/javaCompile.lock
-android/.gradle/6.9/javaCompile/taskHistory.bin
-android/.gradle/6.9/fileChanges/last-build.bin
-android/.gradle/buildOutputCleanup/buildOutputCleanup.lock
-android/.gradle/buildOutputCleanup/outputFiles.bin
-android/.gradle/checksums/checksums.lock
-android/.gradle/checksums/md5-checksums.bin
-android/.gradle/checksums/sha1-checksums.bin
-
-android/.idea
-android/.gradle/config.properties
-
-node_modules/@react-native-community/masked-view/android/.gradle/6.3/fileChanges/last-build.bin
-node_modules/react-native-maps/.gradle/4.10.3/fileChanges/last-build.bin
-
-iOS/Podfile.lock
-
-*.log
-*.lock
-*.bin
-
-node_modules
-
-android/local.properties
-android/app/release/output-metadata.json
-android/secrets.properties
-android/local.properties
-android/local.defaults.properties
-android/app/release
+# generated native folders
+/ios
+/android
