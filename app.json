@@ -9,18 +9,20 @@
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.treemama.iseatree",
-      "buildNumber": "101"
+      "buildNumber": "101",
+      "googleServicesFile": "./GoogleService-Info.plist"
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundImage": "./assets/android-icon-background.png",
+        "backgroundColor": "#FFFFFF",
+        "foregroundImage": "./assets/android_icon_forground.png",
+        "backgroundImage": "./assets/android_icon_background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
       "predictiveBackGestureEnabled": false,
       "package": "com.treemama.iseatree",
-      "versionCode": 101
+      "versionCode": 101,
+      "googleServicesFile": "./google-services.json"
     },
     "web": {
       "favicon": "./assets/favicon.png"
