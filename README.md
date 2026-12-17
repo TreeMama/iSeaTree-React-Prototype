@@ -9,7 +9,7 @@ Android and iOS app for TreeMama. This branch, `fresh-expo`, is a new Expo SDK 5
 | Version | 4.2.4 (101) |
 | Expo SDK | 58.1.2 |
 | React Native | 0.88.2 |
-| Node.js | 22.13 or newer (22.22 is known to work) |
+| Node.js | 22.13 or newer (22.22 and 26 LTS are known to work) |
 
 The old app stays on `develop`. Do not merge `develop` into this branch. Copy source from it when a later step needs an old screen.
 
@@ -74,6 +74,32 @@ Check the TypeScript:
 npx tsc --noEmit
 npm run lint
 ```
+
+## 2b. Run the shell in Expo Go (Mac or Windows)
+
+This is the fastest way to see the current navigation shell. You do not need JDK, Android Studio, or the Firebase secret files for this path. Expo Go only runs the JavaScript UI. Later steps (real Firebase auth, maps, camera) need a development build or a signed native build instead.
+
+1. Create a free Expo account at https://expo.dev if you do not have one.
+2. On the computer, sign in:
+
+```bash
+npx expo login
+```
+
+Confirm with `npx expo whoami`.
+
+3. Install **Expo Go** on your phone (App Store or Google Play). Open Expo Go and sign in with the **same** Expo account.
+4. Start Metro from the repo root:
+
+```bash
+npm start
+```
+
+5. Open the project from Expo Go (scan the QR code, or pick the project from the list once both sides are logged in).
+
+If Expo Go will not open the project, you are almost always not logged into the same account on the computer and on the phone. Sign in on both sides and try again.
+
+You should see **Log in**, with **Create account**, **Reset password**, and **Continue to the app**. That last button opens the five tabs.
 
 ## 3. Add the config files
 
@@ -252,7 +278,9 @@ The app opens on **Log in**. **Continue to the app** opens the five tabs. Those 
 
 ## 10. Day-to-day JavaScript work
 
-For JS-only changes you do not need another release build. Start Metro, then open the debug app:
+For the current shell, Expo Go plus `npm start` is enough (section 2b).
+
+For a native debug install on a connected Android device or emulator (after sections 4–6 exist on that machine):
 
 ```powershell
 npm start
